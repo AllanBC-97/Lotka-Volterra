@@ -1,0 +1,17 @@
+cat > .gitignore <<'EOF'
+# Executáveis e arquivos de compilação
+rk4
+*.o
+*.out
+
+# Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# Configurações locais
+.env
+EOF
