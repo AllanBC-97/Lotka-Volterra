@@ -2,7 +2,7 @@
 
 ## Descrição
 
-Este simples exercício consiste em uma implementação computacional do modelo de **Lotka-Volterra**, também conhecido como modelo Presa-Predador.
+Este simples exercício consiste em uma implementação computacional do modelo de Lotka-Volterra, também conhecido como modelo Presa-Predador.
 
 O modelo é constituído por duas equações diferenciais ordinárias (EDOs) acopladas, que descrevem a dinâmica de interação entre duas populações: presas e predadores.
 
@@ -36,15 +36,11 @@ $\gamma$: taxa de mortalidade dos predadores.
 
 ## Método numérico: Runge-Kutta de quarta ordem (RK4)
 
-Para obter a solução numérica do sistema, foi implementado o método de Runge-Kutta de quarta ordem (RK4).
-
 O método aproxima a solução das equações diferenciais ao longo de um intervalo de tempo, utilizando quatro avaliações da função de derivadas em cada passo de integração.
 
 Essa abordagem permite obter uma aproximação numérica da evolução das populações de presas e predadores ao longo do tempo.
 
 ## Análise de sensibilidade: One-at-a-Time (OAT)
-
-Foi implementada uma análise de sensibilidade local utilizando a abordagem One-at-a-Time (OAT).
 
 O procedimento consiste em perturbar individualmente cada parâmetro do modelo, mantendo os demais fixos em seus respectivos valores de baseline.
 
